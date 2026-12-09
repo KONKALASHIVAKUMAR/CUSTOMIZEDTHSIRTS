@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+body{
+  background : rgb(0, 0, 0);
+}
+nav{
+  height: 5rem;
+  width: 100%;
+  display: flex;
+  background-color: rgba(0, 0, 0, 0.963);
+}
+#logos{
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+#logo{
+  flex-basis: 10%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.6rem;
+  margin: 30px;
+}
+#logo>span{
+  color: red;
+}
+#logos>p{
+  font-size: 10px;
+  position: absolute;
+  top: 50px;
+}
+#links{
+  flex-basis: 55%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+#links>a{
+  text-decoration: none;
+  color: #fff;
+}
+#links>p{
+  color: white;
+}
+#links>.active{
+  border: 2px solid red;
+  border-radius: 30px;
+  background-color: rgba(246, 242, 242, 0.178);
+  height: 2rem;
+  width: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+.dropdown {
+  position: relative;
+}
+
+.dropdown-toggle {
+  cursor: pointer;
+  color: #fff;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: rgba(20, 20, 20, 0.95);
+  border-radius: 12px;
+  padding: 16px 24px;
+  min-width: 220px;
+  flex-direction: column;
+  gap: 18px;
+  z-index: 100;
+}
+
+.dropdown-menu a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.dropdown-menu a:hover {
+  color: #f5c56b; 
+}
+
+/* the key part: show menu on hover */
+.dropdown:hover .dropdown-menu {
+  display: flex;
+}
+#search_bar{
+  flex-basis: 20%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+#search_bar>input{
+  padding: 0.5rem 3rem;
+  background-color: rgba(246, 242, 242, 0.178);
+  border-radius: 1rem;
+  border: none;
+  color: #fff;
+}
+#search_bar>i{
+  color: #ffffff5e;
+  position: absolute;
+  left: 40px;
+  bottom: 30px;
+}
+#user{
+  flex-basis: 15%;
+  color: #fff;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
